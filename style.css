@@ -16,3 +16,79 @@ header {
         top: 10px;
     }
 }
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: #FCF8F0;
+    margin: 30px;
+    height: 90px;
+    border-radius: 15px;
+    position: sticky;
+}
+
+h1 {
+    color: #004F41;
+    font-size: 40px;
+
+    position: relative;
+    right: 150px;
+    top: 20px;
+    cursor: default;
+
+    span {
+        color: #D34E05;
+    }
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    position: relative;
+    top: 35px;
+    left: 10px;
+}
+
+.ibtn {
+
+    button {
+        border-radius: 20px;
+        width: 140px;
+        height: 40px;
+        position: relative;
+        top: 25px;
+        right: 20px;
+        background-color: #E4712D;
+        border-color: #E4712D;
+        color: black;
+        cursor: pointer;
+    }
+
+    .fa-cart-shopping {
+        position: relative;
+        right: 30px;
+        top: 30px;
+        font-size: 25px;
+        cursor: pointer;
+    }
+}
+
+.a1:hover {
+    color: #004F41;
+}
+
+button:hover {
+    background-color: white;
+    border-color: black;
+    transition: 1s;
+}
+
+.login {
+    color: black;
+}
+
+header a:hover .login {
+    color: tan;
+}
