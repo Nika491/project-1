@@ -8,12 +8,11 @@ header {
     background-color: #DC6D2C;
     color: black;
     height: 40px;
+    
 
     p {
         font-size: 20px;
-        position: relative;
-        left: 65px;
-        top: 10px;
+        margin: 20px;
     }
 }
 
@@ -25,6 +24,7 @@ nav {
     height: 90px;
     border-radius: 15px;
     position: sticky;
+
 }
 
 h1 {
@@ -91,4 +91,27 @@ button:hover {
 
 header a:hover .login {
     color: tan;
+}
+
+.brg2 {
+    background-color: #FCF8F0;
+    position: absolute;
+    top: 50px;
+    width: 100%;
+    z-index: -1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.brg2 img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin: 30px;
+}
+
+.smp {
+    position: relative;
+    right: 40px;
 }
