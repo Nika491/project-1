@@ -8,7 +8,7 @@ header {
     background-color: #DC6D2C;
     color: black;
     height: 40px;
-    
+
 
     p {
         font-size: 20px;
@@ -75,7 +75,7 @@ ul {
     }
 }
 
-.a1:hover {
+.a1:focus, .a1:hover {
     color: #004F41;
 }
 
