@@ -37,6 +37,10 @@ body {
 }
 
 .btn2 button {
+    cursor: pointer;
+}
+
+.btn2 button {
     width: 100px;
     height: 40px;
     border-radius: 50px;

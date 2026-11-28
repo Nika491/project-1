@@ -1,0 +1,130 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background-color: #024C3F;
+}
+
+.conteine {
+    border: 2px solid #FCF8F0;
+    background-color: #FCF8F0;
+    border-radius: 10px;
+    margin: auto;
+    width: 1300px;
+    height: 500px;
+}
+
+.conteine {
+    position: relative;
+    top: 200px;
+}
+
+.conteine a {
+    text-decoration: none;
+}
+
+.Home {
+    position: relative;
+    left: 170px;
+    top: 30px;
+}
+
+.RAP {
+    position: relative;
+    left: 240px;
+    top: 13px;
+}
+
+.Home:hover {
+    color: grey;
+}
+
+.RAP2 {
+    text-align: center;
+    margin-left: 270px;
+    margin-top: 30px;
+    font-size: 60px;
+    color: black;
+}
+
+.SYD {
+    text-align: center;
+    margin-left: 20px;
+    margin-top: 30px;
+    font-size: 25px;
+    color: black;
+}
+
+.select3, .data2, .select4 {
+    width: 300px;
+    height: 30px;
+    position: relative;
+    left: 150px;
+    top: 40px;
+    border-radius: 15px;
+    background-color: black;
+    border-color: black;
+    color: white;
+}
+
+.data2 {
+    position: relative;
+    left: 465px;
+    top: 10px;
+    color-scheme: dark;
+}
+
+.data2::-webkit-calendar-picker-indicator {
+    filter: brightness(0) saturate(100%) invert(1);
+    cursor: pointer;
+}
+
+.select4 {
+    position: relative;
+    left: 780px;
+    top: -20px;
+}
+
+.btns {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    width: 930px;
+    position: relative;
+    left: 150px;
+}
+
+.btns button {
+    width: 100%;
+    height: 30px;
+    border-radius: 15px;
+    background-color: #004F41;
+    border-color: black;
+    color: white;
+    margin: 0;
+}
+
+.btns {
+    position: relative;
+    top: 30px;
+}
+
+.btns button:hover {
+    background-color: white;
+    border-color: white;
+}
+
+.btns button:focus {
+    background-color: #C75222;
+    border-color: black;
+}
+
+.chants {
+    position: relative;
+    left: 185px;
+}
