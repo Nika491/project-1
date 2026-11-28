@@ -156,9 +156,8 @@ header a:hover .login {
 }
 
 .order-online {
-    grid-column: 3;
-    grid-row: 1;
-    justify-self: end;
+    position: absolute;
+    left: 820px;
 }
 
 .menu-card {
@@ -258,10 +257,9 @@ form {
 
 .field {
     width: 100%;
-    height: 30px;
+    min-height: 30px;
     border-radius: 5px;
-    position: relative;
-    top: 40px;
+    margin-top: 16px;
 }
 
 .form-h2 {
@@ -278,22 +276,17 @@ form {
     width: 100%;
     height: 30px;
     border-radius: 5px;
-    position: relative;
-    top: 30px;
-    z-index: 1;
 }
 
 .select2 {
     width: 100%;
     height: 30px;
     border-radius: 5px;
-    position: relative;
-    top: 55px;
 }
 
 .Book-a-table2 {
-    position: relative;
-    top: 90px;
+    display: block;
+    margin-top: 16px;
     width: 100%;
     height: 40px;
     background-color: var(--greentext);
@@ -305,3 +298,4 @@ form {
 .Book-a-table2:hover {
     background-color: grey;
 }
+

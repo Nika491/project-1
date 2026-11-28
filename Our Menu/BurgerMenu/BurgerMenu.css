@@ -1,0 +1,34 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.BurgerMenu-h2 {
+    font-size: 50px;
+    margin: 20px;
+    color: black;
+    position: static;
+    right: auto;
+    top: auto;
+}
+
+.Burger-menu {
+    color: var(--money-color);
+    font-size: 30px;
+    margin: 20px;
+}
+
+.btn2 {
+    display: flex;
+    margin: 20px;
+    gap: 30px;
+}
+
+.conteiner2 {
+    margin: 80px;
+}
+
+.fa-sun {
+    color: yellow;
+}
