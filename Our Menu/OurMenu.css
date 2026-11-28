@@ -4,6 +4,21 @@
     box-sizing: border-box;
 }
 
+body {
+    background-color: #FCF8F0;
+}
+
+:root {
+    --btncolor: red;
+    --whitetext: white;
+    --black-text: black;
+    --greentext: #004F41;
+    --leave-icon-color: #48D77C;
+    --egg-icon-color: #F2E4D1;
+    --Wheat-icon-color: #F5DEB3;
+    --money-color: #C75222;
+}
+
 .man-cooking {
     width: 100%;
     height: auto;
@@ -17,8 +32,8 @@
 
 .btn2 {
     display: flex;
+    margin: 20px;
     gap: 30px;
-    margin: 50px;
 }
 
 .btn2 button {
@@ -26,16 +41,153 @@
     height: 40px;
     border-radius: 50px;
     border-color: #C85424;
-    background-color: white;
-    color: black;
+    background-color: var(--whitetext);
+    color: var(--black-text);
 }
 
 .btn2 button:focus {
     background-color: #E4712D;
-    color: white;
+    color: var(--whitetext);
 }
 
 .btn2 button:hover {
-    background-color: #004F41;
-    border-color: #004F41;
+    background-color: var(--greentext);
+    border-color: var(--greentext);
+}
+
+.MainMenu-h2 {
+    font-size: 50px;
+    margin: 20px;
+}
+
+.classic-pizza-menu {
+    color: var(--money-color);
+    font-size: 30px;
+    margin: 20px;
+}
+
+.card2 {
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+    min-height: 500px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.card2 img {
+    width: 100%;
+    height: 250px;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+
+.cardbtn2 {
+    background-color: var(--btncolor);
+    color: var(--whitetext);
+    border-color: var(--btncolor);
+    border-radius: 10px;
+    width: 100%;
+    height: 30px;
+    margin-top: auto;
+    cursor: pointer;
+}
+
+.cardbtn2:hover {
+    background-color: var(--btncolor);
+}
+
+.conteiner2 {
+    margin: 80px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    gap: 30px;
+    width: 100%;
+    max-width: 1260px;
+}
+
+.card2-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    margin: 10px 20px;
+}
+
+.card2-content h2 {
+    padding: 5px;
+}
+
+.cardbtn2:hover {
+    border-color: var(--btncolor);
+}
+
+.card-h2 {
+    color: var(--greentext);
+    font-size: 20px;
+}
+
+.fa-leaf {
+    color: var(--leave-icon-color);
+}
+
+.fa-egg {
+    color: var(--egg-icon-color);
+}
+
+.fa-pepper-hot {
+    color: var(--btncolor);
+}
+
+.fa-wheat-awn {
+    color: var(--Wheat-icon-color);
+}
+
+.icons-and-texts {
+    position: relative;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 24px;
+    margin-top: 12px;
+    list-style: none;
+}
+
+.icons-and-texts li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icons-and-texts i {
+    font-size: 18px;
+}
+
+.money {
+    color: var(--money-color);
+    margin: 10px;
+}
+
+.price-options {
+    margin: 16px 10px;
+    color: var(--black-text);
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.price-options p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.price-options span {
+    color: var(--money-color);
 }

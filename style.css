@@ -4,9 +4,15 @@
     box-sizing: border-box;
 }
 
+:root {
+    --whitetext: white;
+    --blacktext: black;
+    --greentext: #004F41;
+}
+
 header {
     background-color: #DC6D2C;
-    color: black;
+    color: var(--blacktext);
     height: 40px;
 
     position: fixed;
@@ -41,7 +47,7 @@ nav {
 }
 
 h1 {
-    color: #004F41;
+    color: var(--greentext);
     font-size: 40px;
 
     position: relative;
@@ -75,7 +81,7 @@ ul {
         right: 20px;
         background-color: #E4712D;
         border-color: #E4712D;
-        color: black;
+        color: var(--blacktext);
         cursor: pointer;
     }
 
@@ -99,7 +105,7 @@ button:hover {
 }
 
 .login {
-    color: black;
+    color: var(--blacktext);
 }
 
 header a:hover .login {
@@ -187,19 +193,19 @@ header a:hover .login {
 }
 
 .conteiner button:hover {
-    background-color: #004F41;
-    border-color: #004F41;
+    background-color: var(--greentext);
+    border-color: var(--greentext);
     transition: 0.1s;
 }
 
 .gr {
-    color: #004F41;
+    color: var(--greentext);
     font-size: 30px;
     margin: 10px;
 }
 
 .gr-house-picks {
-    color: #004F41;
+    color: var(--greentext);
     margin: 40px;
     font-size: 50px;
 }
@@ -289,9 +295,9 @@ form {
     top: 90px;
     width: 100%;
     height: 40px;
-    background-color: #004F41;
-    border-color: #004F41;
-    color: white;
+    background-color: var(--greentext);
+    border-color: var(--greentext);
+    color: var(--whitetext);
     border-radius: 20px;
 }
 
