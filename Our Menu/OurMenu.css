@@ -191,3 +191,13 @@ body {
 .price-options span {
     color: var(--money-color);
 }
+
+.conteiner3 {
+    margin: 80px;
+}
+
+.On-The-Side {
+    color: var(--money-color);
+    font-size: 30px;
+    margin: 20px;
+}
