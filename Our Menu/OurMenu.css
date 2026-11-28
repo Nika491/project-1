@@ -201,3 +201,9 @@ body {
     font-size: 30px;
     margin: 20px;
 }
+
+.Drinks {
+    color: var(--money-color);
+    font-size: 30px;
+    margin: 20px;
+}
