@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 * {
     padding: 0;
     margin: 0;
@@ -80,9 +82,10 @@ ul {
         top: 25px;
         right: 20px;
         background-color: #E4712D;
-        border-color: #E4712D;
+        border: 1px solid transparent;
         color: var(--blacktext);
         cursor: pointer;
+        transition: background-color 0.1s, border-color 0.1s;
     }
 
     .fa-cart-shopping {
@@ -98,10 +101,9 @@ ul {
     color: #004F41;
 }
 
-button:hover {
+.ibtn button:hover {
     background-color: white;
     border-color: black;
-    transition: 0.1s;
 }
 
 .login {
@@ -147,7 +149,7 @@ header a:hover .login {
     grid-template-rows: auto auto;
 
     position: relative;
-    top: 400px;
+    margin-top: 400px;
 }
 
 .house-picks {
@@ -187,6 +189,7 @@ header a:hover .login {
 .conteiner button {
     width: 160px;
     height: 40px;
+    border: 1px solid #000;
     border-radius: 20px;
     background-color: #F9EFE5;
 }
@@ -232,7 +235,7 @@ header a:hover .login {
 .back-img {
     position: relative;
     width: 100%;
-    margin-top: 400px;
+    margin-top: 40px;
 }
 
 .back-img img {
@@ -262,25 +265,31 @@ form {
     margin-top: 16px;
 }
 
-.form-h2 {
+.field-h2 {
     font-size: 30px;
 }
 
 .field select {
     width: 100%;
     height: 30px;
+    border: 1px solid black;
+    background-color: transparent;
     border-radius: 5px;
 }
 
 .data {
     width: 100%;
     height: 30px;
+    border: 1px solid black;
+    background-color: transparent;
     border-radius: 5px;
 }
 
 .select2 {
     width: 100%;
     height: 30px;
+    border: 1px solid black;
+    background-color: transparent;
     border-radius: 5px;
 }
 
@@ -297,8 +306,44 @@ form {
 
 .Book-a-table2:hover {
     background-color: grey;
+    border-color: grey;
 }
 
 .conteiner a {
     text-decoration: none;
+}
+
+.slider {
+    animation: slidingcard 20s infinite linear;
+}
+
+.slider {
+    background-color: #F9EFE5;
+}
+
+.slider > div {
+    border: none;
+    box-shadow: none;
+}
+
+@keyframes slidingcard {
+    0% {
+        transform: translate(0px);
+    }
+
+    100% {
+        transform: translate(-2700px);
+    }
+}
+
+.sections-h2 {
+    font-size: 20px;
+    color: var(--greentext);
+    margin: auto;
+}
+
+.sections-p {
+    margin: auto;
+    position: relative;
+    top: -90px;
 }

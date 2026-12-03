@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 * {
     padding: 0;
     margin: 0;
@@ -127,4 +129,15 @@ body {
 .chants {
     position: relative;
     left: 185px;
+}
+
+.Request-Now-btn {
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    width: 100px;
+    height: 30px;
+    position: relative;
+    left: 570px;
+    top: 45px;
 }
