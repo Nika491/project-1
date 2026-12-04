@@ -6,6 +6,10 @@
     box-sizing: border-box;
 }
 
+body {
+    overflow-x: hidden;
+}
+
 :root {
     --whitetext: white;
     --blacktext: black;
@@ -402,4 +406,24 @@ form {
 .gr2 {
     font-size: 30px;
     margin: 10px;
+}
+
+.photos {
+    display: grid;
+    grid-template-columns: repeat(7, 220px);
+    width: fit-content;
+    margin-inline: auto;
+    gap: 10px;
+
+    img {
+        width: 220px;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+}
+
+.photos, img:hover {
+    scale: 1.1;
+    transition: 1s;
 }
