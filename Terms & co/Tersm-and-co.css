@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F9EFE5;
+}
+
+.Terms-Co-for-Wix-Templates {
+    margin-left: 250px;
+    margin-top: 200px;
+    color: black;
+}
+
+.ol1 {
+    margin-left: 100px;
+    margin-top: 70px;
+    font-size: 40px;
+    list-style: decimal;
+}
+
+.ol1 p {
+    font-size: 20px;
+    margin-left: 450px;
+    margin-top: -40px;
+}
+
+.hr {
+    margin-top: 50px;
+}
+
+.small-li {
+    font-size: 15px;
+    list-style: disc;
+    margin-top: 10px;
+    margin-left: 470px;
+}
+
+.restrictions {
+    display: block;
+    position: static;
+    gap: 0;
+    margin-left: 420px;
+}
+
+.small-li2 {
+    font-size: 15px;
+    list-style: disc;
+    display: list-item;
+    margin: 0 0 18px 0;
+    line-height: 1.4;
+}

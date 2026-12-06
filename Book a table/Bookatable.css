@@ -39,7 +39,7 @@ body {
 .RAP {
     position: relative;
     left: 240px;
-    top: 13px;
+    top: 7px;
 }
 
 .Home:hover {
@@ -48,9 +48,9 @@ body {
 
 .RAP2 {
     text-align: center;
-    margin-left: 270px;
-    margin-top: 30px;
-    font-size: 60px;
+    position: absolute;
+    left: 270px;
+    top: 30px;
     color: black;
 }
 
@@ -118,7 +118,7 @@ body {
 
 .btns button:hover {
     background-color: white;
-    border-color: white;
+    border: 1px solid black;
 }
 
 .btns button:focus {

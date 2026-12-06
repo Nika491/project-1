@@ -1,0 +1,46 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F9EFE5;
+}
+
+.Acc {
+    text-align: center;
+    margin-top: 200px;
+    margin-left: 250px;
+    color: black;
+}
+
+.LUD {
+    text-align: center;
+    margin-top: 50px;
+    margin-right: 50px;
+    font-size: 25px;
+    color: black;
+}
+
+.accessibility-title {
+    margin-left: 70px;
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.accessibility-text {
+    margin-left: 70px;
+    margin-top: 20px;
+}
+
+.hr {
+    margin-top: 50px;
+}
+
+.accesibility-contact {
+    display: grid;
+    row-gap: 5px;
+    margin-left: 70px;
+    margin-top: 20px;
+}
