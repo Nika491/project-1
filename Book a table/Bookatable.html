@@ -12,7 +12,7 @@
 <body>
 
     <header>
-        <a href=""><p class="login" >Log In</p></a>
+        <a href="../Log In/login.html" target="_blank"><p class="login">Log In</p></a>
     </header>
 
     <nav>
@@ -183,8 +183,65 @@
                 
             </div>
 
-            <button class="Request-Now-btn">Request Now</button>
+            <button class="Request-Now-btn"  type="button" onclick="document.getElementById('book-a-table-small-window').classList.add('show')" class="Book-a-table2">Request Now</button>
     </div>
+
+    
+    <div class="main-area" id="book-a-table-small-window">
+        <form class="main-area-form">
+            <button class="main-area-button1" type="button" onclick="document.getElementById('book-a-table-small-window').classList.remove('show')">X</button>
+
+            <h2 class="main-area-h2">Online reservations are currently unavailable</h2>
+            <p class="main-area-p"><strong>To make a reservation, contact us directly by phone.</strong></p>
+            <button class="main-area-button2" type="button" onclick="document.getElementById('book-a-table-small-window').classList.remove('show')">Close</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="footer-brand">
+            <h2 class="footer-h2">B<span>a</span>nngers</h2>
+            <section class="Footer-Columns">
+                <ul>
+                    <li><p><a href="../index.html" target="_blank">Home</a></p></li>
+                    <li><a href="Bookatable.html" target="_blank">Reservation</a></li>
+                    <li><a href="../Your Cart/YourCart.html" target="_blank">Your Cart</a></li>
+                    <li><a href="../Accesibility/accesibility.html" target="_blank">Accesibility</a></li>
+                </ul>
+                
+                <ul>
+                    <li><p><a href="../Account/account.html" target="_blank">Account</a></p></li>
+                    <li><a href="../Our Menu/MainMenu.html" target="_blank">Our Menu</a></li>
+                    <li><a href="../Tracing/Tracking.html" target="_blank">Tracking</a></li>
+                    <li><a href="../Order Now/OrderNow.html" target="_blank">Order Now</a></li>
+                </ul>
+
+                <ul class="ul3">
+                    <li class="Legal">Legal</li>
+                    <li><a href="../Terms & co/Tersm-and-co.html" target="_blank">Terms & co</a></li>
+                    <li><a href="../Privacy Policy/privacypolicy.html" target="_blank">Privacy Policy</a></li>
+                </ul>
+                
+                <ul class="ul3">
+                    <li class="Contact123">Contact</li>
+                    <li>info@mysite.com</li>
+                    <li>123-456-7890</li>
+                </ul>
+
+                <ul class="ul3">
+                    <li class="Follow">Follow</li>
+
+                    <ul class="ul4">
+                        <li><a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="https://x.com" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+                        <li><a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    </ul>
+                </ul>
+            </section>
+        </div>
+        <a href="Bookatable.html" target="_blank"><button class="footer-book-a-table">Book a Table</button></a>
+
+    </footer>
 
 </body>
 </html>

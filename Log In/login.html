@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <h1 class="h1-Log-In">Log In</h1>
+
+    <main class="Log-In-card">
+        <form class="Log-In">
+            <div class="Log-in-field">
+                <label for="username">Username</label>
+                <input id="username" name="username" type="text" placeholder="Username" required>
+            </div>
+
+            <div class="Log-in-field">
+                <label for="lastname">Last name</label>
+                <input id="lastname" name="lastname" type="text" placeholder="Last name" required>
+            </div>
+
+            <div class="Log-in-field">
+                <label for="tel">Phone number</label>
+                <input id="tel" name="tel" type="tel" placeholder="+995" required>
+            </div>
+
+            <div class="Log-in-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="Email" required>
+            </div>
+
+            <div class="Log-in-field">
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" maxlength="52" placeholder="Password" required>
+            </div>
+
+            <div class="Log-in-field">
+                <label for="confirm-password">Confirm password</label>
+                <input id="confirm-password" name="confirm-password" type="password" maxlength="52" placeholder="Confirm password" required>
+            </div>
+
+            <a class="Register" href="../index.html">Register</a>
+        </form>
+
+
+        <aside class="Log-In-color-panel" aria-hidden="true">
+            <h2>Hello Friend!</h2>
+            <p>Register with your personal datails to unlock all of site future</p>
+        </aside>
+    </main>
+</body>
+</html>

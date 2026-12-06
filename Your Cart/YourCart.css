@@ -18,8 +18,8 @@ body {
 }
 
 .conteine2 {
-    position: relative;
-    top: 200px;
+    margin-top: 200px;
+    margin-bottom: 40px;
 }
 
 .YCh1 {
@@ -39,4 +39,8 @@ body {
 .continue-browsing {
     margin-left: 580px;
     text-decoration: underline;
+}
+
+.continue-browsing:hover {
+    color: grey;
 }

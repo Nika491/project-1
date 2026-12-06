@@ -13,7 +13,7 @@
 <body>
 
     <header>
-        <a href=""><p class="login" >Log In</p></a>
+        <a href="./Log In/login.html" target="_blank"><p class="login">Log In</p></a>
     </header>
 
     <nav>
@@ -124,7 +124,7 @@
                     <option value="6">23:45</option>
                 </select>
 
-                <button class="Book-a-table2">Book a Table</button>
+                <button type="button" onclick="document.getElementById('book-a-table-small-window').classList.add('show')" class="Book-a-table2">Book a Table</button>
             </div>
         </form>
     </div>
@@ -299,9 +299,19 @@
                 </ul>
             </section>
         </div>
-        <a href="Our Menu/MainMenu.html#main-menu" target="_blank"><button class="footer-order-online">Order Online</button></a>
+        <a href="Book a table/Bookatable.html" target="_blank"><button class="footer-book-a-table">Book a Table</button></a>
 
     </footer>
+
+    <div class="main-area" id="book-a-table-small-window">
+        <form class="main-area-form">
+            <button class="main-area-button1" type="button" onclick="document.getElementById('book-a-table-small-window').classList.remove('show')">X</button>
+
+            <h2 class="main-area-h2">Online reservations are currently unavailable</h2>
+            <p class="main-area-p"><strong>To make a reservation, contact us directly by phone.</strong></p>
+            <button class="main-area-button2" type="button" onclick="document.getElementById('book-a-table-small-window').classList.remove('show')">Close</button>
+        </form>
+    </div>
 
 </body>
 </html>
