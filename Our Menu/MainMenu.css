@@ -213,3 +213,112 @@ body {
     font-size: 30px;
     margin: 20px;
 }
+
+@media (min-width: 320px) and (max-width: 750.99px) {
+    .man-cooking img {
+        max-height: 220px;
+        object-fit: cover;
+    }
+
+    .conteiner2,
+    .conteiner3 {
+        margin: 28px 14px;
+    }
+
+    .btn2 {
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 14px 6px;
+    }
+
+    .MainMenu-h2,
+    .BurgerMenu-h2 {
+        font-size: 32px;
+        margin: 14px 6px;
+    }
+
+    .classic-pizza-menu,
+    .On-The-Side,
+    .Drinks,
+    .Burger-menu {
+        font-size: 22px;
+        margin: 14px 6px;
+    }
+
+    .cards {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        max-width: none;
+    }
+
+    .card2 {
+        min-width: 0;
+        max-width: none;
+        min-height: 0;
+    }
+
+    .card2 img {
+        height: 220px;
+    }
+
+    .card2-content {
+        margin: 10px 14px;
+    }
+
+    .icons-and-texts {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    .man-cooking img {
+        max-height: 360px;
+        object-fit: cover;
+    }
+
+    .conteiner2,
+    .conteiner3 {
+        margin: 44px 28px;
+    }
+
+    .btn2 {
+        gap: 16px;
+        margin: 20px 10px;
+    }
+
+    .MainMenu-h2,
+    .BurgerMenu-h2 {
+        font-size: 42px;
+        margin: 16px 10px;
+    }
+
+    .classic-pizza-menu,
+    .On-The-Side,
+    .Drinks,
+    .Burger-menu {
+        font-size: 26px;
+        margin: 16px 10px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+        max-width: none;
+    }
+
+    .card2 {
+        min-width: 0;
+        max-width: none;
+        min-height: 480px;
+    }
+
+    .card2-content {
+        margin: 10px 14px;
+    }
+
+    .icons-and-texts {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+}

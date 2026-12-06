@@ -577,3 +577,429 @@ footer {
     background-color: gray;
     text-decoration: underline;
 }
+
+@media (min-width: 320px) and (max-width: 1000px) {
+    .slider {
+        flex-shrink: 0;
+    }
+
+    .sections-p {
+        position: static;
+        top: auto;
+    }
+}
+
+@media (min-width: 320px) and (max-width: 750.99px) {
+    header p {
+        font-size: 14px;
+        margin: 0 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        align-content: center;
+        height: auto;
+        min-height: 100px;
+        margin: 8px;
+        padding: 8px 10px;
+        gap: 8px;
+    }
+
+    nav ul {
+        order: 3;
+        position: static;
+        flex: 0 0 100%;
+        justify-content: space-between;
+        gap: 4px;
+        top: auto;
+        left: auto;
+        font-size: clamp(10px, 2.7vw, 13px);
+        white-space: nowrap;
+    }
+
+    nav h1 {
+        order: 1;
+        position: static;
+        right: auto;
+        top: auto;
+        font-size: 24px;
+    }
+
+    .ibtn {
+        order: 2;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .ibtn button {
+        position: static;
+        width: 96px;
+        height: 34px;
+        font-size: 11px;
+    }
+
+    .ibtn .fa-cart-shopping {
+        position: static;
+        font-size: 19px;
+    }
+
+    .brg2 {
+        top: 48px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 0 8px;
+    }
+
+    .brg2 img {
+        height: clamp(150px, 40vw, 250px);
+        margin: 0;
+    }
+
+    .smp {
+        position: static;
+        right: auto;
+    }
+
+    .conteiner {
+        grid-template-columns: minmax(0, 1fr);
+        margin-top: 300px;
+        padding: 16px;
+        gap: 14px;
+    }
+
+    .gr-house-picks {
+        grid-column: 1;
+        margin: 8px 0;
+        font-size: 32px;
+    }
+
+    .conteiner .order-online {
+        position: static;
+        left: auto;
+        top: auto;
+        grid-column: 1;
+        justify-self: start;
+        margin: 0 0 8px;
+    }
+
+    .menu-card {
+        grid-row: auto;
+        grid-column: 1;
+        min-width: 0;
+    }
+
+    .conteiner img {
+        height: clamp(180px, 55vw, 280px);
+        border-radius: 20px;
+    }
+
+    .gr {
+        font-size: 24px;
+    }
+
+    .back-img {
+        display: flex;
+        flex-direction: column;
+        margin-top: 24px;
+    }
+
+    .back-img img {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .back-img form {
+        position: static;
+        transform: none;
+        width: calc(100% - 24px);
+        height: auto;
+        margin: -20px auto 0;
+        padding: 18px;
+    }
+
+    .field-h2 {
+        font-size: 20px;
+    }
+
+    main.overflow-hidden {
+        display: flex;
+        overflow: hidden;
+        padding: 8px;
+        gap: 8px;
+    }
+
+    .photos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        padding: 0 12px;
+        scale: 1;
+    }
+
+    .photos img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .burgerMenu22 {
+        padding: 20px 14px;
+    }
+
+    .left-and-right {
+        height: auto;
+        padding: 18px;
+    }
+
+    .bg-menu {
+        font-size: 25px;
+    }
+
+    .black-and-grey {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .Sizzler2 {
+        position: static;
+        width: 100%;
+        height: auto;
+        max-height: 240px;
+        margin-top: 16px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+        min-height: 0;
+        padding: 28px 18px;
+    }
+
+    .footer-brand {
+        width: 100%;
+        gap: 18px;
+    }
+
+    .footer-h2 {
+        font-size: 42px;
+    }
+
+    .Footer-Columns {
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 14px;
+    }
+
+    .Footer-Columns ul {
+        min-width: 0;
+        gap: 9px;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .ul3 {
+        margin-left: 0;
+    }
+
+    .Legal,
+    .Contact123,
+    .Follow {
+        font-size: 20px;
+    }
+
+    .Footer-Columns .ul4 {
+        grid-template-columns: repeat(4, max-content);
+        gap: 8px;
+    }
+
+    .footer-book-a-table {
+        align-self: flex-start;
+        top: 0;
+    }
+
+    .main-area-form {
+        width: calc(100% - 24px);
+        height: auto;
+        min-height: 0;
+        padding: 20px;
+    }
+
+    .main-area-h2 {
+        margin-top: 36px;
+        font-size: 24px;
+    }
+
+    .main-area-p {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    header p {
+        font-size: 16px;
+    }
+
+    nav {
+        height: 76px;
+        margin: 14px 18px;
+        padding: 0 14px;
+        align-items: center;
+    }
+
+    nav ul {
+        position: static;
+        gap: clamp(8px, 1.4vw, 14px);
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    nav h1 {
+        position: static;
+        right: auto;
+        top: auto;
+        flex-shrink: 0;
+        font-size: 28px;
+    }
+
+    .ibtn {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .ibtn button {
+        position: static;
+        width: 112px;
+        height: 36px;
+    }
+
+    .ibtn .fa-cart-shopping {
+        position: static;
+        font-size: 22px;
+    }
+
+    .brg2 {
+        top: 50px;
+        gap: 12px;
+        padding: 0 18px;
+    }
+
+    .brg2 img {
+        height: clamp(250px, 35vw, 340px);
+        margin: 0;
+    }
+
+    .smp {
+        position: static;
+        right: auto;
+    }
+
+    .conteiner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 365px;
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .gr-house-picks {
+        grid-column: 1;
+        margin: 10px;
+        font-size: 38px;
+    }
+
+    .conteiner .order-online {
+        position: static;
+        left: auto;
+        top: auto;
+        grid-column: 2;
+        align-self: center;
+        justify-self: end;
+        margin-right: 10px;
+    }
+
+    .menu-card {
+        grid-row: auto;
+        grid-column: auto;
+        min-width: 0;
+    }
+
+    .conteiner img {
+        height: clamp(240px, 32vw, 340px);
+    }
+
+    .back-img form {
+        top: 50%;
+        left: 70%;
+        width: min(44%, 420px);
+        height: auto;
+        padding: 20px;
+    }
+
+    .field-h2 {
+        font-size: 24px;
+    }
+
+    main.overflow-hidden {
+        display: flex;
+        overflow: hidden;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .photos {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        width: 100%;
+        padding: 0 18px;
+        scale: 1;
+    }
+
+    .photos img {
+        width: 100%;
+        height: 220px;
+    }
+
+    footer {
+        min-height: 0;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 36px 28px;
+    }
+
+    .footer-h2 {
+        font-size: 64px;
+    }
+
+    .Footer-Columns {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .Footer-Columns ul {
+        min-width: 0;
+    }
+
+    .ul3 {
+        margin-left: 0;
+    }
+
+    .Footer-Columns .ul4 {
+        grid-template-columns: repeat(4, max-content);
+    }
+
+    .footer-book-a-table {
+        flex-shrink: 0;
+        top: 0;
+    }
+
+    .main-area-form {
+        width: min(700px, calc(100% - 40px));
+        height: auto;
+        min-height: 340px;
+        padding: 24px;
+    }
+
+    .main-area-h2 {
+        font-size: 38px;
+    }
+}

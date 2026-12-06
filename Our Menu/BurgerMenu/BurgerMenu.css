@@ -35,3 +35,15 @@
     color: yellow;
 }
 
+@media (min-width: 320px) and (max-width: 750.99px) {
+    .conteiner2 {
+        margin: 28px 14px;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    .conteiner2 {
+        margin: 44px 28px;
+    }
+}
+

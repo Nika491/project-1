@@ -44,3 +44,56 @@ body {
     margin-left: 70px;
     margin-top: 20px;
 }
+
+@media (min-width: 320px) and (max-width: 750.99px) {
+    .Acc {
+        margin: 170px 16px 0;
+        font-size: 28px;
+    }
+
+    .LUD {
+        margin: 20px 0;
+        font-size: 18px;
+    }
+
+    .accessibility-title,
+    .accessibility-text,
+    .accesibility-contact {
+        margin-left: 18px;
+        margin-right: 18px;
+    }
+
+    .accessibility-title {
+        font-size: 21px;
+    }
+
+    .accessibility-text,
+    .accesibility-contact {
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    .Acc {
+        margin: 170px 24px 0;
+        font-size: 34px;
+    }
+
+    .LUD {
+        margin: 24px 0;
+        font-size: 22px;
+    }
+
+    .accessibility-title,
+    .accessibility-text,
+    .accesibility-contact {
+        margin-left: 32px;
+        margin-right: 32px;
+    }
+
+    .accessibility-text,
+    .accesibility-contact {
+        line-height: 1.6;
+    }
+}

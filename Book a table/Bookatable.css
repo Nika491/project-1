@@ -209,3 +209,160 @@ body {
     background-color: gray;
     text-decoration: underline;
 }
+
+@media (min-width: 320px) and (max-width: 750.99px) {
+    .conteine {
+        width: calc(100% - 24px);
+        height: auto;
+        min-height: 0;
+        margin: 170px auto 28px;
+        padding: 16px;
+    }
+
+    .Home,
+    .RAP,
+    .RAP2 {
+        position: static;
+    }
+
+    .Home,
+    .RAP {
+        display: inline-block;
+        margin: 0 8px 16px 0;
+    }
+
+    .RAP2 {
+        margin: 10px 0;
+        font-size: 28px;
+    }
+
+    .SYD {
+        margin: 0 0 20px;
+        font-size: 16px;
+    }
+
+    .field3,
+    .field3:last-of-type {
+        display: block;
+        width: 100%;
+        margin-top: 12px;
+    }
+
+    .select3,
+    .data2,
+    .select4 {
+        position: static;
+        width: 100%;
+        margin: 0;
+    }
+
+    .chants {
+        position: static;
+        margin: 16px 0;
+        font-size: 14px;
+    }
+
+    .btns {
+        position: static;
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin-top: 14px;
+    }
+
+    .btns button {
+        min-width: 0;
+        font-size: 12px;
+    }
+
+    .Request-Now-btn {
+        display: block;
+        position: static;
+        margin: 28px auto 0;
+    }
+
+    .main-area-form {
+        width: calc(100% - 24px);
+        height: auto;
+        min-height: 0;
+        padding: 20px;
+    }
+
+    .main-area-h2 {
+        margin-top: 36px;
+        font-size: 24px;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    .conteine {
+        width: calc(100% - 48px);
+        max-width: 920px;
+        height: auto;
+        min-height: 500px;
+        margin: 170px auto 40px;
+        padding: 24px;
+    }
+
+    .Home,
+    .RAP,
+    .RAP2 {
+        position: static;
+    }
+
+    .Home,
+    .RAP {
+        display: inline-block;
+        margin: 0 12px 20px 0;
+    }
+
+    .RAP2 {
+        margin: 12px 0;
+        font-size: 34px;
+    }
+
+    .SYD {
+        margin: 0 0 24px;
+        font-size: 18px;
+    }
+
+    .field3 {
+        display: inline-block;
+        width: 32%;
+        vertical-align: top;
+    }
+
+    .field3:last-of-type {
+        width: 100%;
+    }
+
+    .select3,
+    .data2,
+    .select4 {
+        position: static;
+        width: 100%;
+        margin: 0;
+    }
+
+    .select4 {
+        width: 32%;
+    }
+
+    .chants {
+        position: static;
+        margin: 16px 0;
+    }
+
+    .btns {
+        position: static;
+        width: 100%;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        margin-top: 16px;
+    }
+
+    .Request-Now-btn {
+        display: block;
+        position: static;
+        margin: 36px auto 0;
+    }
+}

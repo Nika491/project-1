@@ -42,3 +42,56 @@ body {
     width: 100px;
     height: 40px;
 }
+
+@media (min-width: 320px) and (max-width: 750.99px) {
+    .conteine3 {
+        top: auto;
+        width: calc(100% - 24px);
+        height: auto;
+        min-height: 340px;
+        margin: 170px auto 28px;
+        padding: 16px;
+    }
+
+    .Log-in-to-view {
+        margin-top: 75px;
+        font-size: 28px;
+    }
+
+    .this-page-only-memebrs {
+        margin: 20px 0 0;
+        text-align: center;
+    }
+
+    .Log-In2 {
+        display: block;
+        margin: 22px auto 0;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    .conteine3 {
+        top: auto;
+        width: calc(100% - 48px);
+        max-width: 1000px;
+        min-height: 420px;
+        height: auto;
+        margin: 170px auto 40px;
+        padding: 24px;
+    }
+
+    .Log-in-to-view {
+        margin-top: 110px;
+        font-size: 34px;
+    }
+
+    .this-page-only-memebrs {
+        margin: 24px 0 0;
+        text-align: center;
+    }
+
+    .Log-In2 {
+        display: block;
+        margin: 24px auto 0;
+    }
+}

@@ -70,3 +70,114 @@
     font-size: 25px;
     color: black;
 }
+
+@media (min-width: 320px) and (max-width: 750.99px) {
+    .please-note-main {
+        height: auto;
+        min-height: 0;
+        padding: 170px 18px 24px;
+    }
+
+    .please-note-main-h2,
+    .privacy-police-p,
+    .wix-privacy-policy {
+        position: static;
+    }
+
+    .please-note-main-h2 {
+        font-size: 24px;
+    }
+
+    .privacy-police-p {
+        margin: 18px 0;
+        font-size: 16px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+    .wix-privacy-policy {
+        padding-left: 20px;
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .PP {
+        margin: 28px 0 0;
+        text-align: center;
+        font-size: 32px;
+    }
+
+    .LUD {
+        margin: 18px 0;
+        font-size: 18px;
+    }
+
+    .accessibility-title,
+    .accessibility-text,
+    .accesibility-contact {
+        margin-left: 18px;
+        margin-right: 18px;
+    }
+
+    .accessibility-title {
+        font-size: 21px;
+    }
+
+    .accessibility-text,
+    .accesibility-contact {
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    .please-note-main {
+        height: auto;
+        min-height: 420px;
+        padding: 160px 32px 32px;
+    }
+
+    .please-note-main-h2,
+    .privacy-police-p,
+    .wix-privacy-policy {
+        position: static;
+    }
+
+    .please-note-main-h2 {
+        font-size: 28px;
+    }
+
+    .privacy-police-p {
+        margin: 22px 0;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .wix-privacy-policy {
+        padding-left: 24px;
+        font-size: 18px;
+    }
+
+    .PP {
+        margin: 32px 0 0;
+        text-align: center;
+        font-size: 42px;
+    }
+
+    .LUD {
+        margin: 24px 0;
+        font-size: 22px;
+    }
+
+    .accessibility-title,
+    .accessibility-text,
+    .accesibility-contact {
+        margin-left: 32px;
+        margin-right: 32px;
+    }
+
+    .accessibility-text,
+    .accesibility-contact {
+        line-height: 1.6;
+    }
+}

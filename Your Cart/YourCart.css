@@ -44,3 +44,55 @@ body {
 .continue-browsing:hover {
     color: grey;
 }
+
+@media (min-width: 320px) and (max-width: 750.99px) {
+    .conteine2 {
+        width: calc(100% - 24px);
+        height: auto;
+        min-height: 340px;
+        margin: 170px auto 28px;
+        padding: 16px;
+    }
+
+    .YCh1 {
+        margin-left: 8px;
+        font-size: 24px;
+    }
+
+    .YCh2 {
+        margin-top: 80px;
+        font-size: 21px;
+    }
+
+    .continue-browsing {
+        display: block;
+        margin: 24px auto 0;
+        text-align: center;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    .conteine2 {
+        width: calc(100% - 48px);
+        max-width: 1000px;
+        height: auto;
+        min-height: 440px;
+        margin: 170px auto 40px;
+        padding: 24px;
+    }
+
+    .YCh1 {
+        margin-left: 24px;
+        font-size: 28px;
+    }
+
+    .YCh2 {
+        margin-top: 120px;
+    }
+
+    .continue-browsing {
+        display: block;
+        margin: 24px auto 0;
+        text-align: center;
+    }
+}
