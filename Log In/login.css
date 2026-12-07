@@ -66,8 +66,8 @@ body {
 }
 
 .Log-in-input > .fa-check {
-    right: 12px;
-    left: auto;
+    top: 12px;
+    right: 170px;
     color: lime;
 }
 

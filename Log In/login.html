@@ -66,7 +66,7 @@
                 </div>
             </div>
 
-            <a class="Register" href="../index.html">Register</a>
+            <button class="Register" type="submit">Register</button>
         </form>
 
 
@@ -75,5 +75,11 @@
             <p>Register with your personal datails to unlock all of site future</p>
         </aside>
     </main>
+    <script>
+        document.querySelector(".Log-In").addEventListener("submit", (event) => {
+            event.preventDefault();
+            window.location.href = "../index.html";
+        });
+    </script>
 </body>
 </html>
