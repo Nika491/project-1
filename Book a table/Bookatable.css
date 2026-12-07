@@ -136,11 +136,11 @@ body {
     background-color: black;
     color: white;
     border-radius: 15px;
-    width: 100px;
+    width: 200px;
     height: 30px;
     position: relative;
-    left: 570px;
-    top: 45px;
+    left: 520px;
+    top: 60px;
 }
 
 .Request-Now-btn:hover {

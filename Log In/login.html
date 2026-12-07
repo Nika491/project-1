@@ -7,7 +7,8 @@
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="login.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="shortcut icon" href="Website Logo/Banngers.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Edu+QLD+Hand:wght@400..700&family=Macondo&family=Noto+Serif+Georgian:wght@100..900&family=Playwrite+AU+SA+Guides&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="../Website Logo/Banngers.png" type="image/x-icon">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
@@ -18,32 +19,51 @@
         <form class="Log-In">
             <div class="Log-in-field">
                 <label for="username">Username</label>
-                <input id="username" name="username" type="text" placeholder="Username" required>
+                <div class="Log-in-input">
+                    <input id="username" name="username" type="text" maxlength="8" placeholder="Username" required>
+                    <i class="fa-solid fa-user" aria-hidden="true"></i>
+                </div>
             </div>
 
             <div class="Log-in-field">
                 <label for="lastname">Last name</label>
-                <input id="lastname" name="lastname" type="text" placeholder="Last name" required>
+                <div class="Log-in-input">
+                    <input id="lastname" name="lastname" type="text" maxlength="12" placeholder="Last name" required>
+                    <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                </div>
             </div>
 
             <div class="Log-in-field">
                 <label for="tel">Phone number</label>
-                <input id="tel" name="tel" type="tel" placeholder="+995" required>
+                <div class="Log-in-input">
+                    <input id="tel" name="tel" type="tel" placeholder="+995" required>
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                </div>
             </div>
 
             <div class="Log-in-field">
                 <label for="email">Email</label>
-                <input id="email" name="email" type="email" placeholder="Email" required>
+                <div class="Log-in-input">
+                    <input id="email" name="email" type="email" placeholder="Email" required>
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </div>
             </div>
 
             <div class="Log-in-field">
                 <label for="password">Password</label>
-                <input id="password" name="password" type="password" maxlength="52" placeholder="Password" required>
+                <div class="Log-in-input">
+                    <input id="password" name="password" type="password" maxlength="52" placeholder="Password" required>
+                    <i class="fa-solid fa-key" aria-hidden="true"></i>
+                </div>
             </div>
 
             <div class="Log-in-field">
                 <label for="confirm-password">Confirm password</label>
-                <input id="confirm-password" name="confirm-password" type="password" maxlength="52" placeholder="Confirm password" required>
+                <div class="Log-in-input">
+                    <input id="confirm-password" name="confirm-password" type="password" maxlength="52" placeholder="Confirm password" required>
+                    <i class="fa-solid fa-key" aria-hidden="true"></i>
+                    <i class="fa-solid fa-check" aria-hidden="true"></i>
+                </div>
             </div>
 
             <a class="Register" href="../index.html">Register</a>

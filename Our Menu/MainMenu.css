@@ -4,6 +4,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: "Arvo", serif;
 }
 
 body {
@@ -43,22 +44,24 @@ body {
 }
 
 .btn2 button {
-    width: 100px;
+    width: 130px;
     height: 40px;
     border-radius: 50px;
-    border-color: #C85424;
+    border: 1px solid #E4712D;
     background-color: var(--whitetext);
     color: var(--black-text);
-}
-
-.btn2 button:focus {
-    background-color: #E4712D;
-    color: var(--whitetext);
 }
 
 .btn2 button:hover {
     background-color: var(--greentext);
     border-color: var(--greentext);
+}
+
+.btn2 button:focus,
+.btn2 button:active {
+    background-color: #E4712D;
+    border-color: #E4712D;
+    color: var(--whitetext);
 }
 
 .MainMenu-h2 {

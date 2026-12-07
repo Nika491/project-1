@@ -2,6 +2,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: "Arvo", serif;
 }
 
 body {
@@ -12,14 +13,9 @@ body {
     border: 2px solid #FCF8F0;
     background-color: #FCF8F0;
     border-radius: 10px;
-    margin: auto;
+    margin: 200px auto 40px;
     width: 1300px;
     height: 500px;
-}
-
-.conteine3 {
-    position: relative;
-    top: 200px;
 }
 
 
@@ -43,9 +39,13 @@ body {
     height: 40px;
 }
 
+.Log-In2:hover {
+    background-color: rgba(0, 128, 0, 0.585);
+    text-decoration: underline;
+}
+
 @media (min-width: 320px) and (max-width: 750.99px) {
     .conteine3 {
-        top: auto;
         width: calc(100% - 24px);
         height: auto;
         min-height: 340px;
@@ -71,7 +71,6 @@ body {
 
 @media (min-width: 751px) and (max-width: 1000px) {
     .conteine3 {
-        top: auto;
         width: calc(100% - 48px);
         max-width: 1000px;
         min-height: 420px;
